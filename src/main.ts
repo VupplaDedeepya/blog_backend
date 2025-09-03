@@ -6,7 +6,7 @@ async function bootstrap() {
 
   app.setGlobalPrefix('api'); // Optional: sets prefix like /api/blog
   app.enableCors({
-     origin: ['http://localhost:3000'], // your Next.js frontend
+     origin: '*', // your Next.js frontend
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE',
     credentials: true,
   }); // Enable CORS if you want to connect from frontend
